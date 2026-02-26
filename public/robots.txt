@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sitemap-tools-jxvq.vercel.app/sitemap.xml
